@@ -1,4 +1,10 @@
-# Análise do Problema da Mochila 0/1
+# Análise do Problema da Mochila
+
+**Disciplina:** Construção e Análise de Algoritmos
+
+**Integrantes:**
+- Samuel Batista Oliveira
+- Pedro Lucas de Oliveira Duarte
 
 ## Por que esse problema pode ser resolvido por programação dinâmica?
 
